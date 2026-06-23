@@ -1,0 +1,16 @@
+# venv & caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# session outputs (gameplay + gaze logs)
+sessions/
+*.pgn
+*.session.json
+
+# large model bundle (re-downloadable via setup.sh)
+assets/face_landmarker.task
+
+# future Emotiv secrets
+.env

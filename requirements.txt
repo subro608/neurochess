@@ -1,0 +1,9 @@
+# NeuroChess — validated on macOS arm64 (M3 Max), Python 3.12.12
+# Install:  python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# Also requires the Stockfish binary on PATH:  brew install stockfish   (optional; pure-python fallback exists)
+python-chess==1.999      # imports as `chess`; engine UCI + SAN/PGN
+chess==1.11.2
+PySide6==6.8.3           # Qt GUI
+mediapipe==0.10.35       # Tasks API FaceLandmarker (legacy solutions API removed in this version)
+opencv-contrib-python==4.13.0.92   # cv2.VideoCapture (pulled by mediapipe)
+numpy==2.0.2             # pinned by mediapipe (<2.1)
